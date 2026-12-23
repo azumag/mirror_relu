@@ -31,7 +31,7 @@
     "@swc/core": "1.16.13",
     "@tauri-apps/cli": "2.12.1",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^26.6.4",
+    "@types/node": "^26.6.12",
     "@wdio/browser-runner": "9.31.2",
     "@wdio/cli": "^9.31.2",
     "@wdio/globals": "^9.31.1",
